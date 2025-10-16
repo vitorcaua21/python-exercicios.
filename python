@@ -1,0 +1,83 @@
+# Leia a idade de uma pessoa e informe se ela é maior ou menor de idade.
+idade = int(input("17"))
+if idade >= 18:
+    print("Você é maior de idade.")
+else:
+    print("Você é menor de idade.")
+
+print("-" * 40)
+
+# Exiba uma contagem regressiva de 10 até 1 usando while.
+contador = 10
+while contador >= 1:
+    print(contador)
+    contador -= 1
+print("FIM DA CONTAGEM!")
+
+print("-" * 40)
+
+# Peça ao usuário números até que ele digite 0. Mostre a soma total.
+soma = 0
+while True:
+    num = float(input("Digite um número (0 para parar): "))
+    if num == 0:
+        break
+    soma += num
+print("Soma total:", soma)
+
+print("-" * 40)
+
+# 4️ Leia 10 números e mostre quantos deles são positivos.
+positivos = 0
+for i in range(1, 11):
+    numero = float(input(f"Digite o {i}º número: "))
+    if numero > 0:
+        positivos += 1
+print("Quantidade de números positivos:", positivos)
+
+print("-" * 40)
+
+# Leia notas até que o usuário digite uma nota negativa. Exiba a média das notas válidas.
+notas = []
+while True:
+    nota = float(input("Digite uma nota (negativa para encerrar): "))
+    if nota < 0:
+        break
+    notas.append(nota)
+if len(notas) > 0:
+    media = sum(notas) / len(notas)
+    print(f"Média das notas válidas: {media:.2f}")
+else:
+    print("Nenhuma nota válida foi digitada.")
+
+print("-" * 40)
+
+# Mostre todos os números pares de 1 a 50 usando laço for.
+print("Números pares de 1 a 50:")
+for i in range(2, 51, 2):
+    print(i, end=" ")
+print("\nFim!")
+
+print("-" * 40)
+
+# Jogo simples: número secreto entre 1 e 10.
+import random
+numero_secreto = random.randint(1, 10)
+tentativa = 0
+print("Tente adivinhar o número secreto entre 1 e 10!")
+while True:
+    palpite = int(input("Seu palpite: "))
+    tentativa += 1
+    if palpite == numero_secreto:
+        print(f"Parabéns! Você acertou em {tentativa} tentativas!")
+        break
+    elif palpite < numero_secreto:
+        print("O número secreto é MAIOR!")
+    else:
+        print("O número secreto é MENOR!")
+
+print("-" * 40)
+
+# Calcule a soma de todos os números ímpares entre 1 e 100.
+soma_impares = sum(i for i in range(1, 101) if i % 2 != 0)
+print("Soma dos números ímpares de 1 a 100:", soma_impares)
